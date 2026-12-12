@@ -15,7 +15,7 @@ Programmez votre carte Arduino avec des blocs visuels et obtenez du code C++ pr�
 - Mise à jour automatique depuis les versions GitHub.
 
 ### Installation
-1. Télécharger `BlocDuino-Setup-1.0.0.exe`.
+1. Télécharger la dernière version.
 2. Windows peut afficher SmartScreen (application non signée) : **Informations complémentaires** → **Exécuter quand même**.
 3. Suivre l'installateur, puis lancer BlocDuino.
 
